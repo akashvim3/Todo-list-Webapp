@@ -53,7 +53,7 @@ A comprehensive, feature-rich task management application built with Django that
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/taskmaster-pro.git
+   git clone https://github.com/akashvim3/taskmaster-pro.git
    cd taskmaster-pro
    ```
 
@@ -366,10 +366,10 @@ We welcome contributions! Please follow these steps:
 
 ## 📞 Support
 
-- **Documentation**: [Wiki](https://github.com/yourusername/taskmaster-pro/wiki)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/taskmaster-pro/issues)
-- **Email**: nahiannazeeb19@gmail.com
-- **Telegram**: [@n4h14n](https://t.me/n4h14n)
+- **Documentation**: [Wiki](https://github.com/akashvim3/taskmaster-pro/wiki)
+- **Issues**: [GitHub Issues](https://github.com/akashvim3/taskmaster-pro/issues)
+- **Email**: ajyak749@gmail.com
+- **Telegram**: [akash](https://t.me/n4h14n)
 
 ## 📄 License
 
@@ -394,7 +394,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] **Offline Support** - Progressive Web App features
 
 ---
-
 **Built with ❤️ by the TaskMaster Pro Team**
 
 *Transform your productivity with intelligent task management.*
